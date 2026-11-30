@@ -326,7 +326,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000081225,100000081225,"Sysco Detroit, LLC",Sysco,41600 Van Born Road,Canton,MI,48188,42.266778,-83.45075,23000.0,70,0,2025-09-11,42449,Brian,,,,2,Major,ok,False,,,,,,,,,,
 100000094168,100000094168,Lineage  - Des Moines,Lineage Logistics,1650 East Madison,Des Moines,IA,50313,41.634082,-93.594004,22873.0,113,0,2025-02-19,49312,Brian,,,,2,Major,ok,False,,,,,,,,,,
 100000050632,100000050632,Lineage Lyons Illinois,Lineage Logistics,8424 West 47th Street,Lyons,IL,60535,41.807614,-87.830707,22802.0,113,0,2025-06-25,49312,Brian,,,,2,Major,ok,False,,,,,,,,,,
-100000012336,100000012336,Lineage Logistics Lyndhurst,Lineage Logistics,383 Mt. Torrey Road,Lyndhurst,VA,22952,38.031238,-78.939101,22771.0,113,0,2023-05-30,49312,Micah,,,,2,Major,ok,False,,,,,,,,,,
+100000012336,100000012336,Lineage Logistics Lyndhurst,Lineage Logistics,383 Mt. Torrey Road,Lyndhurst,VA,22952,38.031238,-78.939101,22771.0,113,0,2023-05-30,49312,Micah,,,,2,Major,soon,False,,,,,,,,,,
 100000201373,100000201373,Koch Foods Berteau,Koch Industries,4404 Berteau Ave,Chicago,IL,60641,41.957179,-87.738815,22671.0,155,0,2023-06-06,311615 • 49312,Brian,,,,2,Major,ok,False,,,,,,,,,,
 100000227934,100000227934,"Americold, Gainesville Candler",Americold,1161 Candler Rd.,Gainesville,GA,30507,34.266784,-83.817428,22501.0,108,0,2025-03-06,49312,Micah,,,,2,Major,ok,False,,,,,,,,,,
 100000189654,100000189654,"Americold, Fort Worth - Meacham    #75195",Americold,350 Meacham Blvd.,Fort Worth,TX,76106,32.825181,-97.351478,22500.0,108,0,2024-05-21,49312,Micah,,,,2,Major,ok,False,,,,,,,,,,
@@ -497,7 +497,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000096479,100000096479,Port Sutton Ammonia Terminal,"Tampa Port Services, Llc",4873 Port Sutton Road,Tampa,FL,33619,27.904833,-82.411556,97992808.0,4,1,2025-06-18,48831,Micah,,,,3,Mid-Market,ok,False,,,,,,,,,,
 100000057323,100000057323,Neches Terminal,"Martin Operating Partnership, Lp",No. 1 Gulf States Road,Beaumont,TX,77704,30.058611,-94.036389,69000000.0,1,7,2022-09-27,49319,Micah,,,,3,Mid-Market,soon,False,,,,,,,,,,
 100000105717,100000105717,US Steel Clairton Works,Us Steel Corporation,400 State Street,Clairton,PA,15025,40.294722,-79.874444,3425172.0,1,2,2021-02-01,33111,Micah,,,,3,Mid-Market,overdue,False,,,,,,,,,,
-100000109269,100000109269,Finch Paper LLC,Finch Paper Holdings Llc,1 Glen Street,Glens Falls,NY,12801,43.306944,-73.641389,2000000.0,1,2,2023-05-24,22131 • 22132 • 322121,Micah,JOHN BRODT,5187923856.0,JOHN.BRODT@BEHANCOM.COM,3,Mid-Market,ok,False,,,,,,,,,,
+100000109269,100000109269,Finch Paper LLC,Finch Paper Holdings Llc,1 Glen Street,Glens Falls,NY,12801,43.306944,-73.641389,2000000.0,1,2,2023-05-24,22131 • 22132 • 322121,Micah,JOHN BRODT,5187923856.0,JOHN.BRODT@BEHANCOM.COM,3,Mid-Market,soon,False,,,,,,,,,,
 100000040056,100000040056,AGRILAND FS INC.  GRISWOLD,"Agriland Fs, Inc.",54911 TROY ROAD,GRISWOLD,IA,51535,41.2269456,-95.1411546,1100000.0,32,0,2024-03-19,44422,Brian,,,,3,Mid-Market,ok,False,,,,,,,,,,
 100000033046,100000033046,AGRILAND FS INC. -Knoxville,"Agriland Fs, Inc.",1166 Quaker Drive,Knoxville,IA,50138,41.2539,-93.1221188,1060000.0,32,0,2024-03-29,44422,Brian,,,,3,Mid-Market,ok,False,,,,,,,,,,
 100000150775,100000150775,"Agriland FS, Inc. - Clarinda Main","Agriland Fs, Inc.",520 S Schenck Rd,Clarinda,IA,51632,40.733997,-95.019357,970000.0,32,0,2023-01-18,44422,Brian,,,,3,Mid-Market,soon,False,,,,,,,,,,
@@ -610,7 +610,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000201024,100000201024,Burke Corporation,Hormel Foods Corporation,1516 South D Avenue,Nevada,IA,50201,42.008277,-93.438778,92000.0,16,0,2022-12-09,31199,Brian,,,,3,Mid-Market,soon,False,,,,,,,,,,
 100000040608,100000040608,Kraft Heinz Foods Company - Lowville,Kraft Heinz,7388 Utica Boulevard,Lowville,NY,13367,43.777532,-75.482696,90581.0,26,0,2022-06-23,311513,Micah,,,,3,Mid-Market,soon,False,,,,,,,,,,
 100000099252,100000099252,HF Sinclair Puget Sound Refining LLC,Hf Sinclair Corporation,8505 South Texas Road,Anacortes,WA,98221,48.465839,-122.560576,90000.0,8,1,2025-08-20,221112 • 32411,Brian,STEPHEN LANG,3602930800.0,STEPHEN.LANG@HFSINCLAIR.COM,3,Mid-Market,ok,False,,,,,,,,,,
-100000082466,100000082466,Eddy Carolina Pride LLC,Carolina Pride Foods Llc,1 Packer Avenue,Greenwood,SC,29646,34.190612,-82.145726,87740.0,1,2,2021-11-30,311612,Micah,,,,3,Mid-Market,soon,False,,,,,,,,,,
+100000082466,100000082466,Eddy Carolina Pride LLC,Carolina Pride Foods Llc,1 Packer Avenue,Greenwood,SC,29646,34.190612,-82.145726,87740.0,1,2,2021-11-30,311612,Micah,,,,3,Mid-Market,overdue,False,,,,,,,,,,
 100000094051,100000094051,Pilgrim's Pride - Russellville Processing Plant,Pilgrim'S Pride Corporation,2045 Highway 244,Russellville,AL,35654,34.462594,-87.66955,87000.0,27,0,2024-03-08,311615,Micah,,,,3,Mid-Market,ok,False,,,,,,,,,,
 100000037042,100000037042,Kraft Heinz Company,Kraft Heinz,2525 SOUTH BRIDGE STREET,NEW ULM,MN,56073,44.29,-94.433611,86598.0,26,0,2025-01-29,311513,Brian,,,,3,Mid-Market,ok,False,,,,,,,,,,
 100000111826,100000111826,Pilgrim's Pride - Moorefield Prepared Foods,Pilgrim'S Pride Corporation,214 South Main Street,Moorefield,WV,26836,39.058649,-78.971511,85100.0,27,0,2024-05-31,311615,Micah,,,,3,Mid-Market,ok,False,,,,,,,,,,
@@ -753,7 +753,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000237629,100000237629,"Walmart Dairy 7390 - Blue Kingfisher, LLC",Walmart,2150 W. Pleasant Center Rd.,Fort Wayne,IN,46819,40.96205,-85.164976,33878.0,38,0,2024-12-03,311511,Brian,,,,3,Mid-Market,ok,False,,,,,,,,,,
 100000089904,100000089904,"Land O'Lakes, Kent","Land O'Lakes, Inc.",2001 Mogadorore,Kent,OH,44240,41.132222,-81.372222,33248.0,3,1,2022-08-17,311512,Brian,,,,3,Mid-Market,soon,False,,,,,,,,,,
 100000150436,100000150436,"DFA Dairy Brands Fluid, LLC dba Oak Farms","Dfa Dairy Brands Fluid, Llc",3417 Leeland,Houston,TX,77003,29.740678,-95.346914,33000.0,17,0,2021-10-21,311511,Micah,,,,3,Mid-Market,overdue,False,,,,,,,,,,
-100000064592,100000064592,Jackson Dairy,The Kroger Company,2600 East 4th Street,Hutchinson,KS,67504,38.058987,-97.884096,33000.0,12,0,2023-05-30,311511,Brian,JUSTIN HARNETT,6206946930.0,JUSTIN.HARNETT@KROGER.COM,3,Mid-Market,ok,False,,,,,,,,,,
+100000064592,100000064592,Jackson Dairy,The Kroger Company,2600 East 4th Street,Hutchinson,KS,67504,38.058987,-97.884096,33000.0,12,0,2023-05-30,311511,Brian,JUSTIN HARNETT,6206946930.0,JUSTIN.HARNETT@KROGER.COM,3,Mid-Market,soon,False,,,,,,,,,,
 100000210577,100000210577,Gordon Food Service - Kenosha,Gordon Food Service,10901 38th Street,Kenosha,WI,53144,42.597583,-87.94193,32500.0,11,0,2025-03-13,49312,Brian,,,,3,Mid-Market,ok,False,,,,,,,,,,
 100000058849,100000058849,"United States Cold Storage, LaVergne","United States Cold Storage, Inc.",1727 J. P. Hennessy Drive,LaVergne,TN,37086,36.02,-86.599167,32194.0,15,0,2024-06-06,49312,Micah,,,,3,Mid-Market,ok,False,,,,,,,,,,
 100000209543,100000209543,"Progressive Processing, LLC",Hormel Foods Corporation,1205 Chavenelle Court,Dubuque,IA,52002,42.4878375,-90.765276,32000.0,16,0,2024-11-05,311612,Brian,,,,3,Mid-Market,ok,False,,,,,,,,,,
@@ -1029,7 +1029,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000094738,100000094738,Mcintosh Power Plant/Northside WWTP,City Of Lakeland,3030 East Lake Parker Drive,Lakeland,FL,33805,28.081111,-81.922778,260818.0,2,0,2024-10-14,221112 • 22132,Micah,,,,4,Standard,ok,False,,,,,,,,,,
 100000021503,100000021503,FARMERS UNION OIL COMPANY,Farmers Union Oil Company,38999 295th St NE,GRYGLA,MN,56727,48.303889,-95.637778,260000.0,7,0,2025-12-22,42459,Brian,,,,4,Standard,ok,False,,,,,,,,,,
 100000124901,100000124901,ALLIED COOPERATIVE - - Townline Road,Allied Cooperative,N 3709 LL Townline Rd,Mauston,WI,53948,43.775278,-90.070556,260000.0,5,0,2023-01-11,49313,Brian,,,,4,Standard,soon,False,,,,,,,,,,
-100000230305,100000230305,Hayden Station,Public Service Company Of Colorado,13125 U.S. Highway 40,Hayden,CO,81639,40.489217,-107.183333,260000.0,3,0,2021-11-29,221112,Brian,,,,4,Standard,soon,False,,,,,,,,,,
+100000230305,100000230305,Hayden Station,Public Service Company Of Colorado,13125 U.S. Highway 40,Hayden,CO,81639,40.489217,-107.183333,260000.0,3,0,2021-11-29,221112,Brian,,,,4,Standard,overdue,False,,,,,,,,,,
 100000013175,100000013175,Farmers Coop Gin & Grain,Joe Herd,Hwy 171,Malone,TX,76660,31.91821,-96.89893,260000.0,2,0,2022-07-13,44422,Micah,,,,4,Standard,soon,False,,,,,,,,,,
 100000204717,100000204717,Oak Grove Steam Electric Generation,Vistra Corp.,8127 Oak Grove Road,Franklin,TX,77856,31.183869,-96.489207,252888.0,3,0,2022-10-14,221112,Micah,,,,4,Standard,soon,False,,,,,,,,,,
 100000013683,100000013683,Ag Partners Coop - Wanamingo,Ag Partners Coop,44704 110th Ave.,Wanamingo,MN,55983,44.302046,-92.810304,252000.0,7,0,2025-02-21,42459,Brian,,,,4,Standard,ok,False,,,,,,,,,,
@@ -1334,7 +1334,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000152826,100000152826,Jasper Wyman & Son  C & D Corp.,Jasper Wyman & Son,Box 601,Deblois,ME,4622,44.724373,-67.979223,46251.0,2,0,2022-11-17,31141,Micah,,,,4,Standard,soon,False,,,,,,,,,,
 100000197351,100000197351,BUD ANTLE LLC,Bud Antle Llc,220 South Ridge Parkway,Bessemer City,NC,28016,35.281111,-81.255556,46121.0,2,0,2024-05-09,311991,Micah,,,,4,Standard,ok,False,,,,,,,,,,
 100000185523,100000185523,Trident Seafoods Corporation-Carrollton Plant,Trident Seafoods Corporation,100 Jerry Dowd Drive,Carrollton,GA,30117,33.616318,-85.109956,46000.0,8,0,2023-10-06,31171,Micah,,,,4,Standard,ok,False,,,,,,,,,,
-100000043222,100000043222,Cromwell Processing Plant Facility #83,Perdue Foods Llc,5025 Highway 231 South,Beaver Dam,KY,42320,37.348028,-86.793333,45700.0,2,0,2023-05-30,311615,Micah,,,,4,Standard,ok,False,,,,,,,,,,
+100000043222,100000043222,Cromwell Processing Plant Facility #83,Perdue Foods Llc,5025 Highway 231 South,Beaver Dam,KY,42320,37.348028,-86.793333,45700.0,2,0,2023-05-30,311615,Micah,,,,4,Standard,soon,False,,,,,,,,,,
 100000011943,100000011943,"Simmons Foods, VB Main",Simmons Prepared Foods Inc.,5 Main Street,Van Buren,AR,72956,35.433056,-94.3575,45628.0,4,0,2023-02-24,311615,Micah,,,,4,Standard,soon,False,,,,,,,,,,
 100000118963,100000118963,"Land O'Frost, Inc.","Land O'Frost, Inc.",911 Hastings Avenue,Searcy,AR,72143,35.238488,-91.727109,45600.0,2,0,2024-06-14,311612,Micah,,,,4,Standard,ok,False,,,,,,,,,,
 100000190697,100000190697,"Roundy's, Inc.",Kroger,1111 West Delafield Road,Oconomowoc,WI,53066,43.060779,-88.473979,45500.0,3,0,2021-01-21,49312,Brian,,,,4,Standard,overdue,False,,,,,,,,,,
@@ -1519,7 +1519,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000172911,100000172911,Russell Stover Chocolates - Iola Kansas Plant,"Russell Stover Chocolates, Llc",1995 Marshmallow Lane,Iola,KS,66749,37.9415,-95.4154,26000.0,3,0,2024-10-25,311352,Brian,,,,4,Standard,ok,False,,,,,,,,,,
 100000176356,100000176356,"BJ's Distribution - Orlando, FL","Bj'S Wholesale Club, Inc.",10900 Central Port Drive,Orlando,FL,32824,28.408308,-81.361386,26000.0,3,0,2021-10-20,49312,Micah,,,,4,Standard,overdue,False,,,,,,,,,,
 100000203086,100000203086,"BJ's Distribution - Rocky Hill, CT","Bj'S Wholesale Club, Inc.",490 Brook Street,Rocky Hill,CT,6067,41.640945,-72.666524,26000.0,3,0,2021-12-03,49312,Micah,,,,4,Standard,soon,False,,,,,,,,,,
-100000171155,100000171155,"Ajinomoto Foods North America, Inc.",Ajico,7124 N. Marine Drive,Portland,OR,97203,45.63226,-122.75062,26000.0,2,0,2021-11-24,31141,Brian,,,,4,Standard,soon,False,,,,,,,,,,
+100000171155,100000171155,"Ajinomoto Foods North America, Inc.",Ajico,7124 N. Marine Drive,Portland,OR,97203,45.63226,-122.75062,26000.0,2,0,2021-11-24,31141,Brian,,,,4,Standard,overdue,False,,,,,,,,,,
 100000220352,100000220352,"Cuisine Solutions, Inc.","Cuisine Solutions, Inc.",1501 Moran Road,Sterling,VA,20166,38.994478,-77.444375,26000.0,1,1,2024-07-31,311991,Micah,,,,4,Standard,ok,False,,,,,,,,,,
 100000128211,100000128211,Fridley Complex,City Of Minneapolis,4500 Marshall St NE,Minneapolis,MN,55421,45.048889,-93.276944,25945.0,2,0,2024-07-11,22131,Brian,,,,4,Standard,ok,False,,,,,,,,,,
 100000107706,100000107706,LS,Agropur,719 North Main Street,Le Sueur,MN,56058,44.467861,-93.910167,25900.0,3,0,2023-05-19,311513 • 311514,Brian,,,,4,Standard,soon,False,,,,,,,,,,
@@ -1686,7 +1686,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000168481,100000168481,BC Systems,Fresh Express,6581 Cattle Drive,Yuma,AZ,85365,32.735056,-114.521139,18000.0,2,0,2023-12-19,311991,Luke,,,,4,Standard,ok,False,,,,,,,,,,
 100000211772,100000211772,"Premium Iowa Pork, LLC","Premium Iowa Pork, Llc",108 1st Ave South,Hospers,IA,51238,43.07316,-95.90845,18000.0,2,0,2025-05-08,31161,Brian,,,,4,Standard,ok,False,,,,,,,,,,
 100000116073,100000116073,Pilgrim's Pride - Mt. Pleasant East Plant,Pilgrim'S Pride,1030 South Pilgrim's Street,Mt. Pleasant,TX,75456,33.147311,-94.981231,18000.0,2,0,2023-06-14,11232,Micah,,,,4,Standard,ok,False,,,,,,,,,,
-100000238192,100000238192,Aldi Haines City,"Aldi, Incorporated",2651 State Rd. 17 South,Haines City,FL,33844,28.070783,-81.615433,17970.0,8,0,2023-05-24,49312,Micah,,,,4,Standard,ok,False,,,,,,,,,,
+100000238192,100000238192,Aldi Haines City,"Aldi, Incorporated",2651 State Rd. 17 South,Haines City,FL,33844,28.070783,-81.615433,17970.0,8,0,2023-05-24,49312,Micah,,,,4,Standard,soon,False,,,,,,,,,,
 100000195246,100000195246,Vertical Cold Storage,Vertical Cold Storage,725 West Pioneer Trace,Pendleton,IN,46064,39.99796,-85.767,17940.0,2,0,2023-09-25,49312,Brian,,,,4,Standard,ok,False,,,,,,,,,,
 100000200203,100000200203,"New Columbia Fruit Packers, LLC",Mark Garrison,2820 River Road,Yakima,WA,98902,46.616892,-120.546406,17800.0,3,0,2022-11-14,42448,Brian,,,,4,Standard,soon,False,,,,,,,,,,
 100000199572,100000199572,Columbia Farms Columbia,House Of Raeford,410 Sunset Blvd.,West Columbia,SC,29169,33.99577,-81.057106,17500.0,9,0,2022-03-18,311615,Micah,,,,4,Standard,soon,False,,,,,,,,,,
@@ -1822,7 +1822,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000207082,100000207082,"DOT Foods, Inc. (Cambridge City, IN)","Dot Foods, Inc.",14600 Gateway Rd.,Cambridge City,IN,47327,39.850846,-85.150802,12800.0,6,0,2024-05-28,49312,Brian,,,,4,Standard,ok,False,,,,,,,,,,
 100000234365,100000234365,"Aldi, Incorporated","Aldi, Incorporated",1985 Old Union Church Road,Salisbury,NC,28146,35.681067,-80.403817,12700.0,8,0,2022-03-07,49312,Micah,,,,4,Standard,soon,False,,,,,,,,,,
 100000209375,100000209375,"BHJ USA, LLC",Rod Deibert,2472 170th Street,Fort Dodge,IA,50501,42.544489,-94.154042,12643.0,2,0,2025-07-03,49312,Brian,,,,4,Standard,ok,False,,,,,,,,,,
-100000238931,100000238931,Aldi Inc. - CT,"Aldi, Incorporated",295 Rye Street,South Windsor,CT,6074,41.860133,-72.5911,12600.0,8,0,2023-05-26,49312,Micah,,,,4,Standard,ok,False,,,,,,,,,,
+100000238931,100000238931,Aldi Inc. - CT,"Aldi, Incorporated",295 Rye Street,South Windsor,CT,6074,41.860133,-72.5911,12600.0,8,0,2023-05-26,49312,Micah,,,,4,Standard,soon,False,,,,,,,,,,
 100000028739,100000028739,Tops Frozen Distribution Center,"Tops Markets, Llc",5000 North America Drive,West Seneca,NY,14224,42.8425,-78.722778,12600.0,2,0,2021-10-05,49312,Micah,,,,4,Standard,overdue,False,,,,,,,,,,
 100000229095,100000229095,Des Moines Cold Storage-East,Des Moines Cold Storage,4770 N.E. 17th Ct.,Des Moines,IA,50313,41.647145,-93.59458,12525.0,2,0,2025-03-05,49312,Brian,,,,4,Standard,ok,False,,,,,,,,,,
 100000167151,100000167151,"BEF Foods, Inc.","Bob Evans Farms, Inc.",640 Birch Road,Xenia,OH,45385,39.679924,-83.911227,12511.0,1,1,2024-01-09,31161,Brian,,,,4,Standard,ok,False,,,,,,,,,,
@@ -2130,7 +2130,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000174214,100000174214,"WASHITA FERTILIZER COMPANY, INC.",Brett Morris,1749 W. Highway 277,NINNEKAH,OK,73067,34.953556,-97.962139,75000.0,1,0,2025-10-06,11199,Micah,,,,5,Single,ok,False,,,,,,,,,,
 100000155841,100000155841,Merschman Fertilizer LLC,Merschman Fertlizer Llc,2351 Ortho Road,Fort Madison,IA,52627,40.616667,-91.383056,75000.0,1,0,2020-05-14,11115,Brian,,,,5,Single,overdue,False,,,,,,,,,,
 100000050339,100000050339,"Kemin Industries, Inc. - Des Moines Facility","Kemin Industries, Inc.",2100 Maury St.,Des Moines,IA,50317,41.582222,-93.58,75000.0,1,0,2019-07-30,311119,Brian,,,,5,Single,overdue,False,,,,,,,,,,
-100000193676,100000193676,"Nebraska Beef, Ltd.",Bill Hughes,4501 South 36th Street,Omaha,NE,68107,41.21497,-95.96598,75000.0,1,0,2023-05-25,311611,Brian,,,,5,Single,ok,False,,,,,,,,,,
+100000193676,100000193676,"Nebraska Beef, Ltd.",Bill Hughes,4501 South 36th Street,Omaha,NE,68107,41.21497,-95.96598,75000.0,1,0,2023-05-25,311611,Brian,,,,5,Single,soon,False,,,,,,,,,,
 100000258035,100000258035,"MEDLOG Cold Storage Savannah, LLC","Medlog Cold Storage Savannah, Llc",1300 Heritage Way,RINCON,GA,31326,32.30361,-81.25388,74000.0,1,0,2025-07-22,49312,Micah,,,,5,Single,ok,False,,,,,,,,,,
 100000192542,100000192542,"Grassland Dairy Products, Inc., Greenwood, WI","Grassland Dairy Products, Inc.",N8790 Fairground Ave.,Greenwood,WI,54437,44.737384,-90.579153,73577.0,1,0,2021-07-21,311512,Brian,,,,5,Single,overdue,False,,,,,,,,,,
 100000188913,100000188913,Jasper Products LLC,Jasper Products Llc,3877 East 27th,Joplin,MO,64804,37.061872,-94.2748,72488.0,1,0,2025-03-19,31151,Brian,,,,5,Single,ok,False,,,,,,,,,,
@@ -2569,7 +2569,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000232964,100000232964,"Daily's Premium Meats, LLC",John Cook,5501 Stockyards Expressway,St. Joseph,MO,64504,39.716542,-94.872745,23000.0,1,0,2021-12-02,311612,Brian,,,,5,Single,soon,False,,,,,,,,,,
 100000192837,100000192837,"Performance Food Group, Rock Hill, SC",Performance Food Group Customized Distribution,1441 Firetower Road,Rock Hill,SC,29730,34.914444,-80.997778,23000.0,1,0,2025-08-13,49312,Micah,,,,5,Single,ok,False,,,,,,,,,,
 100000206779,100000206779,Bozzuto's Inc. North Haven Facility,Bozzuto'S Inc.,400 North Frontage Rd,North Haven,CT,6473,41.357784,-72.861896,23000.0,1,0,2023-09-14,49312,Micah,,,,5,Single,ok,False,,,,,,,,,,
-100000234098,100000234098,Darling Ingredients Inc. - Mifflintown Division,"Darling Ingredients Inc. - Irving, Tx",687 Cleck Road,Mifflintown,PA,17059,40.6176,-77.3837,23000.0,1,0,2023-05-25,31111,Micah,,,,5,Single,ok,False,,,,,,,,,,
+100000234098,100000234098,Darling Ingredients Inc. - Mifflintown Division,"Darling Ingredients Inc. - Irving, Tx",687 Cleck Road,Mifflintown,PA,17059,40.6176,-77.3837,23000.0,1,0,2023-05-25,31111,Micah,,,,5,Single,soon,False,,,,,,,,,,
 100000189912,100000189912,Pacific International Cooling,Pacific International Cooling,4631 East Gila Ridge Road,Yuma,AZ,85365,32.68,-114.554722,23000.0,1,0,2023-09-20,49313,Luke,,,,5,Single,ok,False,,,,,,,,,,
 100000073074,100000073074,Cloverdale Foods Company,Gene Keller,3015 34th Street N.W.,Mandan,ND,58554,46.5856692,-100.593095,22937.0,1,0,2022-08-03,311612,Brian,,,,5,Single,soon,False,,,,,,,,,,
 100000182866,100000182866,"Southern Hens, Inc.","Southern Hens, Inc.",329 Moselle Seminary Road,Moselle,MS,39459,31.524222,-89.307111,22910.0,1,0,2022-08-22,311615,Micah,,,,5,Single,soon,False,,,,,,,,,,
@@ -2784,7 +2784,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000014959,100000014959,"212 Nuway Packing Rd, LLC",M.J. Resurrection Dba 212,212 Nuway Packing Road,Forest City,NC,28043,35.3375,-81.840556,15000.0,1,0,2025-09-18,312113,Micah,,,,5,Single,ok,False,,,,,,,,,,
 100000215411,100000215411,Merchants Foodservice Mississippi,The Merchants Company,870 Boling St.,Jackson,MS,39209,32.343722,-90.236056,15000.0,1,0,2021-08-31,42441,Micah,,,,5,Single,overdue,False,,,,,,,,,,
 100000224946,100000224946,Calbee America,Calbee America Inc.,72600 Lewis & Clark Drive,Boardman,OR,97818,45.853369,-119.646984,15000.0,1,0,2025-04-17,311999,Brian,,,,5,Single,ok,False,,,,,,,,,,
-100000221431,100000221431,"Aero Miami III, LLC",Avison Young,4500 NW 36th Street Bldg. 916,Miami,FL,33166,25.806713,-80.271368,15000.0,1,0,2023-05-30,49312,Micah,,,,5,Single,ok,False,,,,,,,,,,
+100000221431,100000221431,"Aero Miami III, LLC",Avison Young,4500 NW 36th Street Bldg. 916,Miami,FL,33166,25.806713,-80.271368,15000.0,1,0,2023-05-30,49312,Micah,,,,5,Single,soon,False,,,,,,,,,,
 100000233534,100000233534,Warrens Cold Storage,"Jensen Cranberry Bog, Inc.",23899 Aspen Ave,Warrens,WI,54666,44.133031,-90.517725,15000.0,1,0,2021-09-23,49312,Brian,,,,5,Single,overdue,False,,,,,,,,,,
 100000238432,100000238432,"Martin's Famous Pastry Shoppe, Inc.","Martin'S Famous Pastry Shoppe, Inc.",2000 Potato Roll Ln,Valdosta,GA,31601,30.789185,-83.288991,15000.0,1,0,2021-11-23,31181,Micah,,,,5,Single,overdue,False,,,,,,,,,,
 100000240562,100000240562,Dothan Warehouse Freezer Storage,Dothan Warehouse Freezer Storage,3570 Westgate Parkway,Dothan,AL,36303,31.270691,-85.406258,15000.0,1,0,2024-07-19,49312,Micah,,,,5,Single,ok,False,,,,,,,,,,
@@ -2858,7 +2858,7 @@ lead_key,epaid,facility_name,company,addr,city,state,zip,lat,lng,nh3_lbs,locatio
 100000206742,100000206742,"Bubba Foods, LLC","Bubba Foods, Llc","1208 Progress Blvd, SW",Elberton,GA,30635,34.095906,-82.900005,13100.0,1,0,2024-05-13,311612,Micah,,,,5,Single,ok,False,,,,,,,,,,
 100000246879,100000246879,Falls City Foods,Great Western Llc,404 Pacific Street,Falls City,NE,68355,40.04973,-95.59332,13032.0,1,0,2021-06-23,311111,Brian,,,,5,Single,overdue,False,,,,,,,,,,
 100000249082,100000249082,SunOpta,Sunopta,4126 Power Way,Midlothian,TX,76065,32.4329971,-97.0493969,13000.0,1,0,2022-09-02,31199,Micah,,,,5,Single,soon,False,,,,,,,,,,
-100000215242,100000215242,Minnesota Freezer Whse. Co. Albert Lea,Minnesota Freezer Warehouse Co,"820 E 13th St,",Albert Lea,MN,56007,43.626111,-93.356667,13000.0,1,0,2021-11-30,49312,Brian,,,,5,Single,soon,False,,,,,,,,,,
+100000215242,100000215242,Minnesota Freezer Whse. Co. Albert Lea,Minnesota Freezer Warehouse Co,"820 E 13th St,",Albert Lea,MN,56007,43.626111,-93.356667,13000.0,1,0,2021-11-30,49312,Brian,,,,5,Single,overdue,False,,,,,,,,,,
 100000236899,100000236899,Wellness Pet Company,Wellness Pet Company,201 Armour Ave,South St Paul,MN,55075,44.8866,-93.029315,13000.0,1,0,2022-12-21,31111,Brian,,,,5,Single,soon,False,,,,,,,,,,
 100000056645,100000056645,Empire Kosher Poultry Inc.,"Empire Kosher Poultry, Inc.",247 Empire Drive,Mifflintown,PA,17059,40.560463,-77.39744,13000.0,1,0,2025-02-04,311612,Micah,,,,5,Single,ok,False,,,,,,,,,,
 100000150025,100000150025,"DFA Dairy Brands Fluid, LLC dba Oak Farms","Dfa Dairy Brands Fluid, Llc Dba Oak Farms",1314 Fredricksburg Road,San Antonio,TX,78201,29.457355,-98.518332,13000.0,1,0,2024-06-05,311511,Micah,,,,5,Single,ok,False,,,,,,,,,,
@@ -3201,7 +3201,7 @@ cers-89200,,On point Auto,,,,CA,,,,,1,0,,,CERS,,,,5,Single,overdue,True,Revalid:
 cers-89467,,ACCURATE STEEL TREATING,,,,CA,,,,,1,0,,,CERS,,,,5,Single,soon,True,IIAR9 | Violations:2 | Revalid:SOON,89467.0,Los Angeles County Fire Department,2022-07-15,6.0,2.0,True,False,False,soon
 cers-89983,,AERA ENERGY LLC,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,,89983.0,Ventura County Environmental Health,2024-08-06,2.0,0.0,False,False,False,ok
 cers-90167,,AGUA DE LEJOS TRTMNT PLNT,,,,CA,,,,,1,0,,,CERS,,,,5,Single,soon,True,IIAR9 | EPA2024 | Revalid:SOON,90167.0,San Bernardino County Fire Department,2023-04-14,5.0,0.0,True,True,True,soon
-cers-90174,,AGUA MANSA POWER PLANT,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,Violations:1,90174.0,San Bernardino County Fire Department,2023-05-30,4.0,1.0,False,False,False,ok
+cers-90174,,AGUA MANSA POWER PLANT,,,,CA,,,,,1,0,,,CERS,,,,5,Single,soon,True,Violations:1 | Revalid:SOON,90174.0,San Bernardino County Fire Department,2023-05-30,4.0,1.0,False,False,False,soon
 cers-90234,,Air Liquide,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,IIAR9 | Violations:1,90234.0,El Segundo City Fire Department,2025-04-03,10.0,1.0,True,False,False,ok
 cers-90706,,Howmet Global Fastening Systems Inc.,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,IIAR9,90706.0,Torrance Fire Department,2024-04-09,3.0,0.0,True,False,False,ok
 cers-90708,,Howmet Global Fastening Systems Inc,,,,CA,,,,,1,0,,,CERS,,,,5,Single,soon,True,IIAR9 | Violations:2 | Revalid:SOON,90708.0,Orange County Environmental Health,2022-12-06,28.0,2.0,True,False,False,soon
@@ -3701,7 +3701,7 @@ cers-395839,,KERN RIDGE GROWERS -DIGIORGIO/GREEN VALLEY COLD STORAGE,,,,CA,,,,,1
 cers-395895,,KINGS HAWAIIAN BAKERY WEST INC,,,,CA,,,,,1,0,,,CERS,,,,5,Single,soon,True,IIAR9 | Violations:3 | Revalid:SOON,395895.0,Los Angeles City Fire Department,2022-11-16,6.0,3.0,True,False,False,soon
 cers-395907,,KIRSCHENMAN ENT AND PACKING INC,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,IIAR9 | Violations:1,395907.0,Kern County Env Health Services Department,2025-02-12,9.0,1.0,True,True,False,ok
 100000208759,100000208759,KONOIKE PACIFIC CALIFORNIA,,,,CA,,,,,1,0,2024-08-28,,CERS,,,,5,Single,ok,True,Violations:2,395997.0,Los Angeles City Fire Department,2023-12-20,6.0,2.0,False,False,False,ok
-100000180902,100000180902,KONOIKE-E STREET INC,,,,CA,,,,,1,0,2021-11-24,,CERS,,,,5,Single,soon,True,Violations:3 | Revalid:SOON,395998.0,Los Angeles City Fire Department,2023-12-20,6.0,3.0,False,False,False,ok
+100000180902,100000180902,KONOIKE-E STREET INC,,,,CA,,,,,1,0,2021-11-24,,CERS,,,,5,Single,overdue,True,Violations:3 | Revalid:OVERDUE,395998.0,Los Angeles City Fire Department,2023-12-20,6.0,3.0,False,False,False,ok
 cers-396095,,LA BREA BAKERY,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,IIAR9 | Violations:6,396095.0,Los Angeles City Fire Department,2025-03-03,12.0,6.0,True,False,False,ok
 100000190651,100000190651,LA PALOMA GENERATING PLANT,,,,CA,,,,,1,0,2021-04-26,,CERS,,,,5,Single,overdue,True,IIAR9 | Revalid:OVERDUE,396156.0,Kern County Env Health Services Department,2024-03-18,4.0,0.0,True,False,False,ok
 cers-396185,,LAGUNA COUNTY SANITATION DIST.,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,Violations:1,396185.0,Santa Barbara County Environmental Health Services,2025-05-09,4.0,1.0,False,False,False,ok
@@ -3720,7 +3720,7 @@ cers-396749,,JEFF AND TONY'S DSD LLC,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,II
 cers-396821,,LT FARM INC.- HERRING,,,,CA,,,,,1,0,,,CERS,,,,5,Single,overdue,True,Revalid:OVERDUE,396821.0,Kern County Env Health Services Department,2014-05-13,3.0,0.0,False,False,False,overdue
 cers-396896,,World Oil Refining,,,,CA,,,,,1,0,,,CERS,,,,5,Single,soon,True,IIAR9 | Violations:2 | Revalid:SOON,396896.0,Los Angeles County Fire Department,2022-10-06,3.0,2.0,True,False,False,soon
 cers-397002,,MAIN STREET PRODUCE LLC,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,Violations:4,397002.0,Santa Barbara County Environmental Health Services,2024-05-31,4.0,4.0,False,False,False,ok
-100000234686,100000234686,"Fairfield Cooling, Inc.",,,,CA,,,,,1,0,2025-08-01,,CERS,,,,5,Single,ok,True,Violations:1,397005.0,Imperial CUPA - DTSC,2021-11-30,2.0,1.0,False,False,False,soon
+100000234686,100000234686,"Fairfield Cooling, Inc.",,,,CA,,,,,1,0,2025-08-01,,CERS,,,,5,Single,ok,True,Violations:1,397005.0,Imperial CUPA - DTSC,2021-11-30,2.0,1.0,False,False,False,overdue
 100000139673,100000139673,Malburg Generating Station,,,,CA,,,,,1,0,2024-06-20,,CERS,,,,5,Single,ok,True,IIAR9 | Violations:1,397022.0,Vernon Health & Environmental Control Department,2024-10-08,5.0,1.0,True,False,False,ok
 100000089619,100000089619,Mandalay Generating Station,,,,CA,,,,,1,0,2014-06-10,,CERS,,,,5,Single,overdue,True,Revalid:OVERDUE,397049.0,Oxnard City CUPA,2018-06-27,2.0,0.0,False,False,False,overdue
 cers-397054,,MANNING BEEF LLC,,,,CA,,,,,1,0,,,CERS,,,,5,Single,soon,True,IIAR9 | Violations:3 | Revalid:SOON,397054.0,Los Angeles County Fire Department,2022-05-23,17.0,3.0,True,False,False,soon
@@ -3993,7 +3993,7 @@ cers-561902,,Anacapa Fresh Logistics #3,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True
 100000243426,100000243426,United Natural Foods West Inc. - Riverside,,,,CA,,,,,1,0,2025-03-06,,CERS,,,,5,Single,ok,True,Violations:3,562785.0,Riverside County Department of Env Health,2024-07-16,4.0,3.0,False,True,False,ok
 cers-564470,,"Cana Rose Realty Holdings, LLC",,,,CA,,,,,1,0,,,CERS,,,,5,Single,overdue,True,Revalid:OVERDUE,564470.0,Kern County Env Health Services Department,2013-12-18,1.0,0.0,False,False,False,overdue
 cers-565114,,Xtractor Depot,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,Violations:1,565114.0,San Bernardino County Fire Department,2024-01-04,3.0,1.0,False,False,False,ok
-cers-566673,,Pratt & Whitney CMC Center of Excellence,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,Violations:1,566673.0,San Diego County Department of Env Health,2023-05-26,1.0,1.0,False,False,False,ok
+cers-566673,,Pratt & Whitney CMC Center of Excellence,,,,CA,,,,,1,0,,,CERS,,,,5,Single,soon,True,Violations:1 | Revalid:SOON,566673.0,San Diego County Department of Env Health,2023-05-26,1.0,1.0,False,False,False,soon
 cers-566865,,Leftbank Art,,,,CA,,,,,1,0,,,CERS,,,,5,Single,overdue,True,Revalid:OVERDUE,566865.0,Los Angeles County Fire Department,2013-02-01,1.0,0.0,False,False,False,overdue
 cers-567236,,Agro-Jal,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,Violations:2,567236.0,Santa Barbara County Environmental Health Services,2024-11-22,3.0,2.0,False,False,False,ok
 cers-567433,,Cannagas Supply,,,,CA,,,,,1,0,,,CERS,,,,5,Single,ok,True,Violations:1,567433.0,San Bernardino County Fire Department,2024-09-25,1.0,1.0,False,False,False,ok
